@@ -1,24 +1,24 @@
 # Caregiver Workforce & Shift Analysis (Jan–Nov 2026)
 
-An end-to-end data analysis project examining 11 months of shift schedules across 9 anonymized caregivers (`S01`–`S09`). The goal is to evaluate total workload trends, shift balance, double-shift frequency, and potential burnout risks.
+Data analysis project examining 11 months of shift schedules across 9 anonymized caregivers (`S01`–`S09`). The goal is to evaluate total workload trends, shift balance, double-shift frequency
 
 ---
 
-## 📂 Repository Structure
+## Repository Structure
 - `caregiver_analysis.ipynb` — Google Colab notebook containing data cleaning, validation, and visualization code.
-- `process/caregiver_shifts_final.csv` — Cleaned, long-format master dataset (2,700 rows, 7 columns, anonymized).
+- `process/caregiver_shifts_final.csv` — Cleaned, long-format master dataset.
 - `result/` — Generated analytical visualizations (`.png`).
 
 ---
 
-## 🧹 Data Preparation & Quality Control
+## Data Preparation & Quality Control
 - **Consolidation:** Merged 11 monthly Excel shift schedules into a single structured CSV dataset.
 - **Validation:** Verified `0` missing values, `0` duplicate records (date + staff_id), and `100%` hour reconciliation against original source sheets.
 - **Privacy:** Anonymized all staff names into IDs (`S01`–`S09`) and excluded raw Excel files.
 
 ---
 
-## 📊 Key Visualizations & Insights
+## Visualizations & Insights
 
 ### 1. Monthly Working Hours Trend
 ![Monthly Working Hours](result/01_monthly_hours.png)
@@ -37,7 +37,6 @@ An end-to-end data analysis project examining 11 months of shift schedules acros
 
 ### 4. Peak Month Daily Heatmap (August 2026)
 ![August 2026 Heatmap](result/04_aug_heatmap.png)
-- **Burnout Risk:** Several caregivers worked **2–3 consecutive 24–27 hour shifts** (e.g., `S01` on days 2–4, `S04` on days 17–19, `S07` on days 14–16).
 - **Consistent Schedule:** `S08` worked **12 hrs/day for 31 consecutive days** with zero days off.
 - **Flexible Support:** `S09` had the most days off (12 days).
 
