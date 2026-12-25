@@ -42,6 +42,6 @@ A hands-on data analysis project built to practice data analytics tools while ex
 
 ---
 
-## 🛠️ Tools Used
+## Tools Used
 - **Python:** `pandas`, `matplotlib`, `seaborn`
 - **Environment:** Google Colab
