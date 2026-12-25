@@ -1,6 +1,6 @@
 # Caregiver Workforce & Shift Analysis (Jan–Nov 2026)
 
-Data analysis project examining 11 months of shift schedules across 9 anonymized caregivers (`S01`–`S09`). The goal is to evaluate total workload trends, shift balance, double-shift frequency
+A hands-on data analysis project built to practice data analytics tools while examining 11 months of shift schedules . The goal is to evaluate total workload trends, shift balance, and double-shift frequency.
 
 ---
 
